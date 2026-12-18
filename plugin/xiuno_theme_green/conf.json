@@ -1,0 +1,10 @@
+{
+    "name": "绿色主题",
+    "brief": "绿色护眼纸色系的 Xiuno 主题，护眼浅绿纸底 + 松绿主色 + 翠绿强调，仅样式不改功能。WorkBuddy & likeweixue 出品。",
+    "version": "1.0.0",
+    "bbs_version": "4.0.4",
+    "installed": 1,
+    "enable": 1,
+    "hooks_rank": [],
+    "dependencies": []
+}
